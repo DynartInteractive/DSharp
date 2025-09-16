@@ -1,0 +1,9 @@
+<ds>
+{%
+    if (viewData.Scripts.Count) {
+        for (script of viewData.Scripts.Items) {
+            ds.renderTag(script)
+        }
+    }
+%}
+</ds>

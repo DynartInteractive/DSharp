@@ -1,0 +1,19 @@
+<ds>
+    {% if (component.Menus.Count()) { %}
+        <ul>
+            {% for (menu of component.Menus.Items()) { %}
+                <li>
+                    <ds-menu var="menu" />
+                </li>
+            {% } %}
+        </ul>
+    {% } %}
+    <ds require="jquery" />
+    <ds section="init-scripts">
+        <script>
+            $(document).ready(() => {
+                DsNavBar.create($('{{ component.IdSelector() }}'))
+            })
+        </script>
+    </ds>
+</ds>

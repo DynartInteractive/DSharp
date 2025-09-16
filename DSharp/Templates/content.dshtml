@@ -1,0 +1,8 @@
+<ds>
+    {% viewData.Title = 'Specific title' %}
+    <ds-require id="jquery" />
+    <ds-section name="content">
+        <a id="yep">Click Me!</a>
+    </ds-section>
+    <ds-include path="~/content-init-scripts" />
+</ds>

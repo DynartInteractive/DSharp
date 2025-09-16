@@ -1,0 +1,9 @@
+<ds>
+    <ds-section name="init-scripts">
+        <script>
+            $(document).ready(() => {
+            $('#yep').click(() => { alert('yoohoo') })
+            })
+        </script>
+    </ds-section>
+</ds>

@@ -1,0 +1,9 @@
+<ds>
+{%
+    if (viewData.Styles.Count) {
+        for (style of viewData.Styles.Items) {
+            ds.renderTag(style)
+        }
+    }
+%}
+</ds>

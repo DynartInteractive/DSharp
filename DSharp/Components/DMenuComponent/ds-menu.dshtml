@@ -1,0 +1,23 @@
+<ds>
+    <a>
+        <ds-icon var="component.Icon" />
+        <span>{{ component.Label }}</span>
+    </a>
+    {% if (component.SubMenus.Count() || component.Actions.Count()) { %}
+        <ul>        
+            {% for (submenu of component.SubMenus.Items()) { %}
+                <li>
+                    <ds-menu var="submenu" />
+                </li>
+            {% } %}
+            {% for (action of component.Actions.Items()) { %}
+                <li>
+                    <a href="{{ action.Href }}">
+                        <ds-icon var="action.Icon" />
+                        <span>{{ action.Label }}</span>
+                    </a>
+                </li>
+            {% } %}
+        </ul>
+    {% } %}
+</ds>

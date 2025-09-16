@@ -1,0 +1,18 @@
+<html lang="{{ viewData.Culture }}" translation="{{ viewData.AutoTranslate }}">
+<head>
+    <title>{{ viewData.Title }}</title>
+    <meta charset="{{ viewData.CharacterSet }}" />
+    {% for (metaEntry of Object.entries(viewData.Meta)) { const [name, content] = metaEntry %}
+        <meta name="{{ name }}" content="{{ content }}" />
+    {% } %}
+    <ds-styles />
+</head>
+<body>
+    <ds-navbar />
+    <ds-sidebar />
+    <ds-content />
+    <ds-footer />
+    <ds-scripts />
+    <ds-section name="init-scripts" />
+</body>
+</html>
